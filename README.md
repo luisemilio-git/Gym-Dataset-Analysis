@@ -7,6 +7,7 @@ Este projeto tem como objetivo comparar modelos lineares regularizados (**Ridge*
 ## Estrutura do Repositório
 
 ```text
+├── artigo/              # Artigo do trabalho
 ├── base-de-dados/       # Conjunto de dados utilizado (gym.csv)
 ├── codigos/             # Script de treinamento e avaliação
 ├── README.md            # Documentação do projeto
@@ -62,8 +63,8 @@ Ao final da execução, os modelos são avaliados no conjunto de teste por meio 
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/luisemilio-git/seu-repositorio.git
-   cd seu-repositorio
+   git clone https://github.com/luisemilio-git/Gym-Dataset-Analysis.git
+   cd Gym-Dataset-Analysis
    ```
 
 2. **Instale as dependências:**
