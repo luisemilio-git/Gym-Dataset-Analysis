@@ -44,7 +44,7 @@ O modelo utiliza as seguintes variáveis de entrada (*features*) da base `gym.cs
 * **Ajuste de Hiperparâmetros:** *Grid Search* avaliado via **5-Fold Cross-Validation** (`KFold`) testando 24 combinações:
   * Camadas ocultas (`hidden`): `(32, 16)`, `(64, 32)`, `(128, 64)`
   * Taxa de aprendizado (`lr`): `0.001`, `0.003`, `0.01`, `0.03`
-  * Decaimento de peso (`weight_decay`): `0.0`, `$10^{-4}$`
+  * Decaimento de peso (`weight_decay`): `0.0`, `10^-4`
 
 ---
 
@@ -74,7 +74,7 @@ Ao final da execução, os modelos são avaliados no conjunto de teste por meio 
 3. **Execute o script principal:**
    *(Certifique-se de que o caminho para `gym.csv` no script aponte corretamente para `base-de-dados/gym.csv` caso execute a partir da raiz).*
    ```bash
-   python codigos/seu_script.py
+   python codigos/codigo.py
    ```
 
 ---
