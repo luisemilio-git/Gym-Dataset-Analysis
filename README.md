@@ -8,8 +8,7 @@ Este projeto tem como objetivo comparar modelos lineares regularizados (**Ridge*
 
 ```text
 ├── base-de-dados/       # Conjunto de dados utilizado (gym.csv)
-├── codigos/             # Scripts de pré-processamento, treinamento e avaliação
-├── .gitignore           # Arquivos e diretórios ignorados pelo Git
+├── codigos/             # Script de treinamento e avaliação
 ├── README.md            # Documentação do projeto
 └── requirements.txt     # Dependências do ambiente Python
 ```
